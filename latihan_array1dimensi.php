@@ -1,12 +1,12 @@
 <?php
 echo "<h4>Soal 1 - Array 1 Dimensi</h4>";
 
-$buah = ["Apel", "Jeruk", "Mangga", "Pisang", "Anggur"];
+$nama = ["Alica", "Kuroo", "Luffy", "Zoro", "Nami"];
 
-echo "Daftar Buah:<br>";
-for ($i = 0; $i < count($buah); $i++) {
-    echo ($i + 1) . ". " . $buah[$i] . "<br>";
+echo "Daftar Nama : <br>";
+
+for($i = 0; $i < count($nama); $i++)
+{
+    echo ($i + 1) . ". " . $nama[$i] . "<br>";
 }
-
-echo "<br><hr>";
 ?>
